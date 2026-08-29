@@ -39,6 +39,6 @@
 
 要是这工具真帮到你剪片、找梗、调内容，从舆情中挖掘出有价值的信息，欢迎来赞助我，让我更有动力把它打磨下去：
 
-👉 [GitHub Sponsors](https://github.com/sponsors/libertyAlone/dashboard)
+👉 [GitHub Sponsors](https://github.com/sponsors/libertyAlone)
 
 价格随意，心意最值钱。谢谢你看完。
